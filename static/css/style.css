@@ -534,3 +534,60 @@ footer {
     }
 
 }
+/* LOGIN AND REGISTER BUTTONS */
+
+.auth-link {
+    text-decoration: none;
+    color: #198754;
+    font-weight: 600;
+    padding: 10px 15px;
+}
+
+.register-btn {
+    text-decoration: none;
+    background: #198754;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #146c43;
+}
+.welcome-user {
+    color: #198754;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.logout-btn {
+    background: #198754;
+    color: white !important;
+    padding: 9px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #146c43;
+}
+
+.welcome-user {
+    color: #198754;
+    font-weight: bold;
+    margin-left: 12px;
+}
+
+.logout-btn {
+    background: #198754;
+    color: white !important;
+    padding: 9px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.logout-btn:hover {
+    background: #126b40;
+}

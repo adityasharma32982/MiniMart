@@ -334,64 +334,6 @@ checkoutForm.addEventListener("submit", async function(event) {
 });
 
 
-// AI SHOPPING ASSISTANT
-const chatForm = document.getElementById("chat-form");
-
-chatForm.addEventListener("submit", async function(event) {
-
-    event.preventDefault();
-
-    const input = document.getElementById("chat-input");
-    const messages = document.getElementById("chat-messages");
-
-    const question = input.value.trim();
-
-    if (!question) return;
-
-    const userMessage = document.createElement("p");
-    userMessage.className = "user-msg";
-    userMessage.textContent = question;
-
-    messages.appendChild(userMessage);
-
-    input.value = "";
-
-    const botMessage = document.createElement("p");
-    botMessage.className = "bot-msg";
-    botMessage.textContent = "Thinking...";
-
-    messages.appendChild(botMessage);
-
-    try {
-
-        const response = await fetch("/api/assistant", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-                message: question
-            })
-        });
-
-        const data = await response.json();
-
-        if (!response.ok) {
-            throw new Error("Assistant is unavailable.");
-        }
-
-        botMessage.textContent = data.reply;
-
-    } catch (error) {
-
-        botMessage.textContent = error.message;
-
-    }
-
-    messages.scrollTop = messages.scrollHeight;
-
-});
-
 
 // INITIAL CART
 updateCart();
